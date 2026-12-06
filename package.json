@@ -25,7 +25,7 @@
     "@storybook/html": "^10.6.8",
     "@storybook/html-vite": "^10.6.8",
     "azure-devops-extension-api": "^5.281.0",
-    "azure-devops-extension-sdk": "^4.2.0",
+    "azure-devops-extension-sdk": "^5.0.0",
     "conventional-changelog-conventionalcommits": "^9.3.1",
     "esbuild": "^0.28.2",
     "jszip": "^3.10.2",
