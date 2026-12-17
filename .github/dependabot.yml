@@ -20,6 +20,10 @@ updates:
     commit-message:
       prefix: build(deps)
     groups:
+      # Storybook packages only work at the same version: every update, majors
+      # included, comes as one pull request.
+      storybook:
+        patterns: ["storybook", "@storybook/*"]
       npm-minor-and-patch:
         update-types: [minor, patch]
     # Held on semantic-release 25: version 26 needs Node >=26.13 and runs on prerelease
@@ -58,6 +62,10 @@ updates:
     commit-message:
       prefix: build(deps)
     groups:
+      # Storybook packages only work at the same version: every update, majors
+      # included, comes as one pull request.
+      storybook:
+        patterns: ["storybook", "@storybook/*"]
       demo-minor-and-patch:
         update-types: [minor, patch]
 
