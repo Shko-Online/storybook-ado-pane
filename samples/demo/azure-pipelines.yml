@@ -12,7 +12,7 @@ variables:
 steps:
   - task: UseNode@1
     inputs:
-      version: '22.x'
+      version: '26.x'
 
   - script: npm ci
     displayName: Install dependencies
