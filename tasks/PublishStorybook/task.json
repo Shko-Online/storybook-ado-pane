@@ -18,7 +18,7 @@
     "Minor": 0,
     "Patch": 0
   },
-  "minimumAgentVersion": "2.144.0",
+  "minimumAgentVersion": "4.265.0",
   "instanceNameFormat": "Publish Storybook",
   "inputs": [
     {
@@ -61,14 +61,6 @@
   ],
   "execution": {
     "Node24": {
-      "target": "index.js",
-      "argumentFormat": ""
-    },
-    "Node20_1": {
-      "target": "index.js",
-      "argumentFormat": ""
-    },
-    "Node16": {
       "target": "index.js",
       "argumentFormat": ""
     }

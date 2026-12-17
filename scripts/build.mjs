@@ -92,7 +92,10 @@ await esbuild.build({
   bundle: true,
   platform: 'node',
   format: 'cjs',
-  target: 'node16',
+  // task.json declares only the Node24 handler (agent 4.265.0 and later). On a host that
+  // cannot run Node 24 (old glibc, Windows Server 2012 R2, 32-bit Windows) the agent falls
+  // back to its bundled Node 20, never lower, so the bundle must still run there.
+  target: 'node20',
   // task-lib loads its own resource files from its package folder at runtime, so it
   // ships as a regular dependency instead of being bundled.
   external: ['azure-pipelines-task-lib'],

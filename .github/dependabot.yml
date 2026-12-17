@@ -42,6 +42,11 @@ updates:
     groups:
       task-minor-and-patch:
         update-types: [minor, patch]
+    # The task runs on the agent's Node24 handler: its Node types stay on 24 until the
+    # agent offers a newer one (task.json "execution").
+    ignore:
+      - dependency-name: "@types/node"
+        update-types: [version-update:semver-major]
 
   # The sample Storybook that the demo pipeline builds and publishes.
   - package-ecosystem: npm

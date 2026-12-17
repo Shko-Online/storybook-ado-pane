@@ -161,7 +161,7 @@ const CRC_TABLE = (() => {
   return table;
 })();
 
-/** CRC-32 of a buffer. (zlib.crc32 exists only from Node 20.15; the task also runs on Node 16.) */
+/** CRC-32 of a buffer. (Written when the task also ran on Node 16, before zlib.crc32 in Node 20.15.) */
 function crc32(data: Buffer): number {
   let crc = 0xffffffff;
   for (let i = 0; i < data.length; i++) crc = CRC_TABLE[(crc ^ data[i]) & 0xff] ^ (crc >>> 8);
